@@ -1,0 +1,139 @@
+# ============================================================
+# Project 019 - AWS S3 Backup & Restore Manager
+# ============================================================
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ------------------------------------------------------------
+# Virtual environments
+# ------------------------------------------------------------
+
+.venv/
+venv/
+env/
+ENV/
+
+# ------------------------------------------------------------
+# Environment / secrets
+# ------------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.crt
+*.cer
+
+# AWS credentials / configuration
+.aws/
+aws_credentials/
+credentials
+config
+
+# ------------------------------------------------------------
+# SQLite / local application data
+# ------------------------------------------------------------
+
+*.db
+*.sqlite
+*.sqlite3
+
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ------------------------------------------------------------
+# Local test data
+# ------------------------------------------------------------
+
+Project019-TestData/
+Project019-RestoreTest/
+Project019-VersionRestoreTest/
+Project019-SHA-RestoreTest/
+
+# Windows absolute-path test directories if accidentally
+# copied into the project
+*-TestData/
+*-RestoreTest/
+*-VersionRestoreTest/
+*-SHA-RestoreTest/
+
+# ------------------------------------------------------------
+# Logs
+# ------------------------------------------------------------
+
+*.log
+logs/
+
+# ------------------------------------------------------------
+# Test / coverage output
+# ------------------------------------------------------------
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+
+# ------------------------------------------------------------
+# Build / packaging
+# ------------------------------------------------------------
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ------------------------------------------------------------
+# IDE / editor files
+# ------------------------------------------------------------
+
+.vscode/
+.idea/
+
+*.code-workspace
+
+# ------------------------------------------------------------
+# Operating system files
+# ------------------------------------------------------------
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------------------------
+# Temporary files
+# ------------------------------------------------------------
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ------------------------------------------------------------
+# Project-specific temporary restore/output directories
+# ------------------------------------------------------------
+
+restore_output/
+restore_test/
+backup_test/
+test_output/
